@@ -1,3 +1,4 @@
 nome:ilone leticia duarte moreira
 matricula:926464
-print:
+print:![alt text](curriculo.png)
+![alt text](curriculo.png)
